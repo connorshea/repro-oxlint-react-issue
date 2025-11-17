@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["react"],
+  "categories": {},
+  "env": {
+    "builtin": true
+  },
+  "rules": {
+    "react/exhaustive-deps": "error"
+  },
+  "settings": {},
+  "globals": {},
+  "ignorePatterns": []
+}
